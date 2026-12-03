@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: rate-limiter
+
+# Small numbers on purpose, so you can hit the limit by hand with curl.
+ratelimiter:
+  limit: 5
+  window: 1m
